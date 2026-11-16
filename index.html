@@ -8,9 +8,9 @@
     <meta name="description" content="One film frame a day, out of focus. Name the film in six takes; every miss pulls focus." />
     <title>Frame Zero</title>
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
-    <script type="module" crossorigin src="/assets/main-DP3Thw9k.js"></script>
+    <script type="module" crossorigin src="/assets/main-prGJIp7o.js"></script>
     <link rel="modulepreload" crossorigin href="/assets/modulepreload-polyfill-P2Xu9kJm.js">
-    <link rel="stylesheet" crossorigin href="/assets/main-ClknaeJD.css">
+    <link rel="stylesheet" crossorigin href="/assets/main-DsYIbisy.css">
   </head>
   <body>
     <a class="skip-link" href="#deck">Skip to the game controls</a>
@@ -84,6 +84,15 @@
             <ol class="slots" id="slots" aria-hidden="true"></ol>
           </div>
           <ol class="log-list" id="log-list" aria-label="Your takes"></ol>
+          <div class="heat-key" id="heat-key" hidden>
+            <ol class="heat-scale" aria-label="Temperature of a miss, by release year">
+              <li class="heat-hot" data-heat="hot"><b>Hot</b><small>0&ndash;2 yrs</small></li>
+              <li class="heat-warm" data-heat="warm"><b>Warm</b><small>3&ndash;5 yrs</small></li>
+              <li class="heat-cool" data-heat="cool"><b>Cool</b><small>6&ndash;12 yrs</small></li>
+              <li class="heat-cold" data-heat="cold"><b>Cold</b><small>13+ yrs</small></li>
+            </ol>
+            <p class="heat-key-note">How far a miss&rsquo;s release year is from the film&rsquo;s. Warmer or cooler compares it with your last guess.</p>
+          </div>
         </div>
 
         <form class="guess" id="guess-form" autocomplete="off" novalidate>
